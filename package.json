@@ -17,7 +17,7 @@
     "co": "^4.6.0",
     "co-body": "^6.2.0",
     "co-express": "^1.2.2",
-    "config": "^1.31.0",
+    "config": "^4.4.2",
     "express": "^4.19.2",
     "jsonschema": "^1.4.1",
     "jsonwebtoken": "^9.0.2",
